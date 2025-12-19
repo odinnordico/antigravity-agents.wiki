@@ -2,6 +2,8 @@
 
 The **Antigravity Agent CLI** (`agent-cli`) is a versatile tool designed to streamline the management of agent-based rules and workflows. By fetching curated content directly from GitHub, it enables developers to maintain high standards of code quality and automation consistency across projects.
 
+> **Inspiration:** This project draws inspiration from **Google's Antigravity Agent-First IDE** ([antigravity.codes](https://antigravity.codes/)) and its comprehensive library of [predefined rules](https://antigravity.codes/rules).
+
 ## Quick Links
 
 - [[Commands]]: Learn how to use `list` and `get`.
